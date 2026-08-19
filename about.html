@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About · Welmira Pasta Odyssey</title>
+  <!-- premium typography · unique system -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+  <style>
+    /* ---------- reset & base ---------- */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #fbf8f4;
+      color: #1d1b1a;
+      font-family: 'Inter', sans-serif;
+      font-weight: 400;
+      line-height: 1.6;
+      padding: 0 1.5rem;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+    .container {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+    /* ---------- brand identity · Welmira Pasta Odyssey ---------- */
+    :root {
+      --color-cream: #f5ede4;
+      --color-ink: #1d1b1a;
+      --color-sand: #d6c9b8;
+      --color-terracotta: #b65f4a;
+      --color-gold: #c9a87c;
+      --color-stone: #8f8276;
+      --color-paper: #fcf9f5;
+    }
+    /* ---------- typography ---------- */
+    h1, h2, h3, h4, .serif {
+      font-family: 'Instrument Serif', serif;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+    }
+    h1 { font-size: 3.8rem; line-height: 1.1; }
+    h2 { font-size: 2.8rem; line-height: 1.15; }
+    h3 { font-size: 2rem; line-height: 1.2; }
+    .label-sm { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600; color: var(--color-stone); }
+    /* ---------- header · navigation ---------- */
+    .nav-odyssey {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.8rem 0 1.2rem;
+      border-bottom: 1px solid rgba(214, 201, 184, 0.3);
+      flex-wrap: wrap;
+      position: relative;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-family: 'Instrument Serif', serif;
+      font-size: 2.2rem;
+      letter-spacing: -0.02em;
+      color: var(--color-ink);
+    }
+    .logo-icon {
+      width: 40px; height: 40px;
+      background: var(--color-terracotta);
+      border-radius: 60% 40% 50% 30%;
+      transform: rotate(8deg);
+      display: inline-block;
+      position: relative;
+    }
+    .logo-icon::after {
+      content: '⌗';
+      position: absolute;
+      font-size: 1.6rem;
+      color: var(--color-paper);
+      top: 6px; left: 10px;
+      transform: rotate(-8deg);
+    }
+    .nav-links {
+      display: flex;
+      gap: 2.4rem;
+      font-weight: 500;
+      font-size: 0.95rem;
+      letter-spacing: 0.02em;
+      color: var(--color-stone);
+      flex-wrap: wrap;
+    }
+    .nav-links a { transition: color 0.2s; }
+    .nav-links a:hover { color: var(--color-terracotta); }
+    /* ---------- about hero (split) ---------- */
+    .about-hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      padding: 4rem 0 2.5rem;
+      align-items: center;
+    }
+    .about-hero h1 { font-size: 4.2rem; line-height: 1.05; }
+    .about-hero .sub {
+      font-size: 1.2rem;
+      color: var(--color-stone);
+      max-width: 90%;
+      margin-top: 0.8rem;
+    }
+    .about-visual {
+      background: var(--color-cream);
+      padding: 2.5rem 2rem;
+      border-radius: 60px 4px 60px 4px;
+      text-align: center;
+      box-shadow: 0 16px 40px -12px rgba(29,27,26,0.06);
+    }
+    .about-visual .big-symbol {
+      font-size: 5rem;
+      display: block;
+      margin-bottom: 0.2rem;
+    }
+    /* ---------- mission block ---------- */
+    .mission-block {
+      background: var(--color-paper);
+      padding: 3rem 3rem 3.5rem;
+      border-radius: 40px 8px 40px 8px;
+      margin: 2rem 0 3rem;
+      border: 1px solid #e8dfd4;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.02);
+    }
+    .mission-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.5rem;
+      margin-top: 2rem;
+    }
+    .mission-item {
+      background: #f4eee7;
+      padding: 1.8rem 1.6rem;
+      border-radius: 30px 4px 30px 4px;
+      transition: background 0.2s;
+    }
+    .mission-item h3 { font-size: 1.6rem; margin-bottom: 0.3rem; }
+    /* ---------- team / contributors ---------- */
+    .team-section {
+      padding: 2.5rem 0 3rem;
+    }
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      margin-top: 1.8rem;
+    }
+    .team-card {
+      background: var(--color-paper);
+      padding: 1.8rem 1.6rem 2rem;
+      border-radius: 40px 4px 40px 4px;
+      border: 1px solid #e6ddd2;
+      transition: all 0.2s;
+    }
+    .team-card:nth-child(2) { border-radius: 4px 40px 4px 40px; }
+    .team-card:nth-child(3) { border-radius: 40px 4px 40px 4px; background: #f4eee7; }
+    .team-card .role { font-size: 0.8rem; font-weight: 600; color: var(--color-terracotta); letter-spacing: 0.04em; }
+    /* ---------- timeline / milestones ---------- */
+    .milestones {
+      background: var(--color-cream);
+      margin: 0 -1.5rem;
+      padding: 3rem 1.5rem 4rem;
+      border-radius: 60px 0 60px 0;
+    }
+    .milestone-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem 3rem;
+      margin-top: 2rem;
+    }
+    .milestone-item {
+      display: flex;
+      gap: 1.2rem;
+      align-items: baseline;
+      border-bottom: 1px solid rgba(214, 201, 184, 0.3);
+      padding-bottom: 0.8rem;
+    }
+    .milestone-item .year { font-weight: 600; font-size: 1.3rem; min-width: 80px; color: var(--color-terracotta); }
+    /* ---------- footer ---------- */
+    .footer-odyssey {
+      border-top: 1px solid #ddd2c5;
+      padding: 3rem 0 2rem;
+      margin-top: 2rem;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 2.5rem;
+      font-size: 0.9rem;
+    }
+    .footer-odyssey .col h4 { font-family: 'Instrument Serif', serif; font-size: 1.3rem; margin-bottom: 0.8rem; }
+    .footer-odyssey .col p, .footer-odyssey .col a { color: var(--color-stone); display: block; margin: 0.2rem 0; }
+    .footer-odyssey .col a:hover { color: var(--color-terracotta); }
+    .footer-bottom {
+      border-top: 1px solid #e3d8cc;
+      padding: 1.5rem 0;
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--color-stone);
+      flex-wrap: wrap;
+    }
+    /* ---------- responsive ---------- */
+    @media (max-width: 1000px) {
+      .about-hero { grid-template-columns: 1fr; }
+      .mission-grid { grid-template-columns: 1fr; }
+      .team-grid { grid-template-columns: 1fr; }
+      .milestone-list { grid-template-columns: 1fr; }
+      .footer-odyssey { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 700px) {
+      .nav-links { gap: 1rem; font-size: 0.8rem; }
+      .footer-odyssey { grid-template-columns: 1fr; }
+      h1 { font-size: 2.8rem; }
+    }
+    /* extras */
+    .btn-ghost {
+      display: inline-block;
+      margin-top: 1.4rem;
+      font-weight: 600;
+      border-bottom: 2px solid var(--color-terracotta);
+      padding-bottom: 0.2rem;
+      transition: all 0.2s;
+      color: var(--color-ink);
+    }
+    .btn-ghost:hover { border-bottom-width: 4px; color: var(--color-terracotta); }
+    .pill-btn {
+      background: var(--color-ink);
+      color: var(--color-paper);
+      padding: 0.6rem 1.8rem;
+      border-radius: 40px;
+      font-weight: 500;
+      font-size: 0.85rem;
+      letter-spacing: 0.02em;
+      transition: background 0.25s;
+      border: none;
+      cursor: default;
+    }
+    .pill-btn:hover { background: var(--color-terracotta); }
+  </style>
+</head>
+<body>
+<div class="container">
+  <!-- header / navigation -->
+  <header class="nav-odyssey">
+    <div class="logo">
+      <span class="logo-icon"></span>
+      Welmira Pasta · Odyssey
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html">Terms Of Privacy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html">Cookies Policy</a>
+      <a href="disclaimer.html">Disclaimer</a>
+      <a href="categories.html">Categories</a>
+    </div>
+  </header>
+
+  <!-- ABOUT PAGE : editorial storytelling -->
+  <main>
+    <!-- about hero -->
+    <section class="about-hero">
+      <div>
+        <span class="label-sm">✦ about · the odyssey</span>
+        <h1>Pasta,<br />place &<br />perspective</h1>
+        <p class="sub">Welmira Pasta Odyssey is a journal of culinary curiosity. We travel from grain to table, exploring the culture, craft, and stories behind every shape.</p>
+        <a href="#" class="btn-ghost">Our manifesto →</a>
+      </div>
+      <div class="about-visual">
+        <span class="big-symbol">🍝</span>
+        <p style="font-weight: 500; font-size: 1.2rem;">“Pasta is a map of human ingenuity.”</p>
+        <p style="color: var(--color-stone); font-size: 0.9rem;">— founder’s note, 2020</p>
+      </div>
+    </section>
+
+    <!-- mission: 3 pillars -->
+    <section class="mission-block">
+      <span class="label-sm">🗺️ · three compass points</span>
+      <h2 style="margin-top: 0.2rem;">What we stand for</h2>
+      <div class="mission-grid">
+        <div class="mission-item"><h3>🌾 Craft</h3><p>We honour the artisans, the millers, the pastaie. Every shape has a lineage.</p></div>
+        <div class="mission-item"><h3>📜 History</h3><p>From ancient Etruscans to modern extrusion, we trace pasta’s global journey.</p></div>
+        <div class="mission-item"><h3>🍽️ Community</h3><p>Sharing tables, recipes, and stories — pasta is a language that unites.</p></div>
+      </div>
+    </section>
+
+    <!-- team / contributors -->
+    <section class="team-section">
+      <span class="label-sm">🧑‍🍳 · the voices behind</span>
+      <h2 style="margin-top: 0.2rem;">Contributors & editors</h2>
+      <div class="team-grid">
+        <div class="team-card"><span class="role">editor-in-chief</span><h3>Marta Vialli</h3><p style="color: var(--color-stone);">Food historian, author of <em>Pasta Semiotica</em>.</p></div>
+        <div class="team-card"><span class="role">senior writer</span><h3>Leo Caruso</h3><p style="color: var(--color-stone);">Chef and fermentation enthusiast, based in Bologna.</p></div>
+        <div class="team-card"><span class="role">visual storyteller</span><h3>Elena Park</h3><p style="color: var(--color-stone);">Photographer documenting pasta rituals across Italy.</p></div>
+      </div>
+    </section>
+
+    <!-- timeline / milestones (about the journal) -->
+    <section class="milestones">
+      <span class="label-sm">⏳ · journal milestones</span>
+      <h2 style="margin-top: 0.2rem;">A chronicle of pasta</h2>
+      <div class="milestone-list">
+        <div class="milestone-item"><span class="year">2020</span><span>First dispatch: “The Geometry of Pasta” published</span></div>
+        <div class="milestone-item"><span class="year">2021</span><span>Launched the “Regions” series — 12 deep-dives</span></div>
+        <div class="milestone-item"><span class="year">2022</span><span>Collaboration with Museo della Pasta, Rome</span></div>
+        <div class="milestone-item"><span class="year">2023</span><span>Pasta Atlas book proposal accepted</span></div>
+        <div class="milestone-item"><span class="year">2025</span><span>Digital archive reaches 300+ articles</span></div>
+        <div class="milestone-item"><span class="year">2026</span><span>Welmira Odyssey: a new chapter</span></div>
+      </div>
+      <p style="margin-top: 2rem; color: var(--color-stone); font-style: italic;">“We are, and always will be, students of the durum grain.”</p>
+    </section>
+
+    <!-- extra: values / quote block -->
+    <div style="background: #fcf9f5; padding: 2rem 2.5rem; margin: 3rem 0; border-radius: 60px 0 60px 0; border: 1px solid #e8dfd4;">
+      <div style="display: flex; flex-wrap: wrap; gap: 2.5rem; align-items: center; justify-content: space-between;">
+        <div><span class="label-sm">📖 · editorial philosophy</span><p style="font-size: 1.2rem; max-width: 500px;">We believe pasta is a living archive — of geography, memory, and taste.</p></div>
+        <div style="background: var(--color-cream); padding: 0.8rem 2rem; border-radius: 40px;"><span>📍 Tuscany · New York · Tokyo</span></div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- footer -->
+  <footer class="footer-odyssey">
+    <div class="col"><h4>Welmira · Odyssey</h4><p>Authority journal since 2020. Exploring pasta culture, craft, and history.</p><p style="margin-top: 0.8rem;">📍 Tuscany · New York · Tokyo</p></div>
+    <div class="col"><h4>Pages</h4><a href="#">Home</a><a href="#">Blog</a><a href="#">Categories</a><a href="#">About</a><a href="#">Contact</a><a href="#">Authors</a></div>
+    <div class="col"><h4>Policy</h4><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookie</a><a href="#">Disclaimer</a><a href="#">Editorial</a></div>
+    <div class="col"><h4>Resources</h4><a href="#">Archive</a><a href="#">FAQ</a><a href="#">Sitemap</a><a href="#">Resources</a></div>
+  </footer>
+  <div class="footer-bottom">
+    <span>© 2026 Welmira Pasta Odyssey — all rights reserved</span>
+    <span>crafted with salt & semolina</span>
+  </div>
+</div>
+<!-- end container -->
+</body>
+</html>

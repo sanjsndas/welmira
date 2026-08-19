@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welmira Pasta Odyssey · Disclaimer</title>
+  <!-- premium typography · unique system -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+  <style>
+    /* ---------- reset & base ---------- */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #fbf8f4;
+      color: #1d1b1a;
+      font-family: 'Inter', sans-serif;
+      font-weight: 400;
+      line-height: 1.6;
+      padding: 0 1.5rem;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+    .container {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+    /* ---------- brand identity · Welmira Pasta Odyssey ---------- */
+    :root {
+      --color-cream: #f5ede4;
+      --color-ink: #1d1b1a;
+      --color-sand: #d6c9b8;
+      --color-terracotta: #b65f4a;
+      --color-gold: #c9a87c;
+      --color-stone: #8f8276;
+      --color-paper: #fcf9f5;
+    }
+    /* ---------- typography ---------- */
+    h1, h2, h3, h4, .serif {
+      font-family: 'Instrument Serif', serif;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+    }
+    h1 { font-size: 3.8rem; line-height: 1.1; }
+    h2 { font-size: 2.8rem; line-height: 1.15; }
+    h3 { font-size: 2rem; line-height: 1.2; }
+    .label-sm { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600; color: var(--color-stone); }
+    /* ---------- header · navigation (unique floating) ---------- */
+    .nav-odyssey {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.8rem 0 1.2rem;
+      border-bottom: 1px solid rgba(214, 201, 184, 0.3);
+      flex-wrap: wrap;
+      position: relative;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-family: 'Instrument Serif', serif;
+      font-size: 2.2rem;
+      letter-spacing: -0.02em;
+      color: var(--color-ink);
+    }
+    .logo-icon {
+      width: 40px; height: 40px;
+      background: var(--color-terracotta);
+      border-radius: 60% 40% 50% 30%;
+      transform: rotate(8deg);
+      display: inline-block;
+      position: relative;
+    }
+    .logo-icon::after {
+      content: '⌗';
+      position: absolute;
+      font-size: 1.6rem;
+      color: var(--color-paper);
+      top: 6px; left: 10px;
+      transform: rotate(-8deg);
+    }
+    .nav-links {
+      display: flex;
+      gap: 2.4rem;
+      font-weight: 500;
+      font-size: 0.95rem;
+      letter-spacing: 0.02em;
+      color: var(--color-stone);
+      flex-wrap: wrap;
+    }
+    .nav-links a { transition: color 0.2s; }
+    .nav-links a:hover { color: var(--color-terracotta); }
+    .nav-extra { display: flex; gap: 1.2rem; align-items: center; }
+    .pill-btn {
+      background: var(--color-ink);
+      color: var(--color-paper);
+      padding: 0.6rem 1.8rem;
+      border-radius: 40px;
+      font-weight: 500;
+      font-size: 0.85rem;
+      letter-spacing: 0.02em;
+      transition: background 0.25s;
+      border: none;
+    }
+    .pill-btn:hover { background: var(--color-terracotta); }
+
+    /* ---------- disclaimer page specific ---------- */
+    .disclaimer-hero {
+      padding: 3rem 0 1.5rem;
+      text-align: center;
+    }
+    .disclaimer-hero h1 {
+      font-size: 3.4rem;
+    }
+    .disclaimer-hero p {
+      max-width: 700px;
+      margin: 0.6rem auto 0;
+      color: var(--color-stone);
+      font-size: 1.1rem;
+    }
+
+    .disclaimer-content {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2rem 0 4rem;
+      background: var(--color-paper);
+      border-radius: 60px 4px 60px 4px;
+      padding: 3rem 3.5rem;
+      box-shadow: 0 16px 40px -12px rgba(29, 27, 26, 0.05);
+      border: 1px solid #e8dfd4;
+    }
+    .disclaimer-content h2 {
+      font-size: 2.2rem;
+      margin: 2rem 0 0.6rem;
+      font-family: 'Instrument Serif', serif;
+      font-weight: 400;
+      border-bottom: 1px solid #e3d8cc;
+      padding-bottom: 0.4rem;
+    }
+    .disclaimer-content h2:first-of-type {
+      margin-top: 0;
+    }
+    .disclaimer-content p {
+      margin: 1rem 0;
+      color: #2a2725;
+    }
+    .disclaimer-content ul {
+      margin: 0.6rem 0 1.2rem 1.8rem;
+      color: #2a2725;
+    }
+    .disclaimer-content ul li {
+      margin: 0.4rem 0;
+    }
+    .disclaimer-content .highlight-box {
+      background: #f4eee7;
+      padding: 1.4rem 2rem;
+      border-radius: 40px 4px 40px 4px;
+      margin: 1.8rem 0;
+      border-left: 6px solid var(--color-terracotta);
+      font-style: italic;
+    }
+    .disclaimer-content .label-sm {
+      display: inline-block;
+      margin-top: 1.2rem;
+    }
+    .disclaimer-content address {
+      font-style: normal;
+      color: var(--color-stone);
+      margin: 0.2rem 0;
+    }
+    .disclaimer-content a {
+      color: var(--color-terracotta);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .disclaimer-content a:hover {
+      color: var(--color-ink);
+    }
+
+    /* footer same as original */
+    .footer-odyssey {
+      border-top: 1px solid #ddd2c5;
+      padding: 3rem 0 2rem;
+      margin-top: 2rem;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 2.5rem;
+      font-size: 0.9rem;
+    }
+    .footer-odyssey .col h4 { font-family: 'Instrument Serif', serif; font-size: 1.3rem; margin-bottom: 0.8rem; }
+    .footer-odyssey .col p, .footer-odyssey .col a { color: var(--color-stone); display: block; margin: 0.2rem 0; }
+    .footer-odyssey .col a:hover { color: var(--color-terracotta); }
+    .footer-bottom {
+      border-top: 1px solid #e3d8cc;
+      padding: 1.5rem 0;
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--color-stone);
+      flex-wrap: wrap;
+    }
+
+    /* responsive */
+    @media (max-width: 1000px) {
+      .footer-odyssey { grid-template-columns: 1fr 1fr; }
+      .disclaimer-content { padding: 2rem 1.8rem; }
+    }
+    @media (max-width: 700px) {
+      .nav-links { gap: 1rem; font-size: 0.8rem; }
+      .footer-odyssey { grid-template-columns: 1fr; }
+      .disclaimer-hero h1 { font-size: 2.8rem; }
+      .disclaimer-content { padding: 1.8rem; border-radius: 30px 4px 30px 4px; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <!-- header / navigation (identical) -->
+  <header class="nav-odyssey">
+    <div class="logo">
+      <span class="logo-icon"></span>
+      Welmira Pasta · Odyssey
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html">Terms Of Privacy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html">Cookies Policy</a>
+      <a href="disclaimer.html" style="color: var(--color-terracotta);">Disclaimer</a>
+      <a href="categories.html">Categories</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- disclaimer hero -->
+    <section class="disclaimer-hero">
+      <span class="label-sm">⚖️ · clarity first</span>
+      <h1>Disclaimer</h1>
+      <p>Transparency is the cornerstone of our kitchen. Please read this disclaimer carefully before using our content.</p>
+    </section>
+
+    <!-- disclaimer content (unique and rich) -->
+    <article class="disclaimer-content">
+      <h2>1. General information</h2>
+      <p>The information provided on Welmira Pasta Odyssey is for general informational and educational purposes only. While we strive to keep the content accurate and up-to-date, we make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability with respect to the website or the information, products, services, or related graphics contained on the site for any purpose.</p>
+
+      <h2>2. Not professional advice</h2>
+      <p>Content on this site—whether culinary, historical, or cultural—is not intended to replace professional advice. We are pasta enthusiasts, not doctors, nutritionists, or legal experts. Always seek the advice of qualified professionals regarding any specific questions you may have.</p>
+
+      <div class="highlight-box">
+        <span style="font-size: 1.2rem;">🥣</span> Our recipes are tested with love, but your results may vary. Cooking is an art, not a science.
+      </div>
+
+      <h2>3. External links</h2>
+      <p>Our articles may contain links to external websites (e.g., pasta producers, culinary institutes, or ingredient suppliers). We have no control over the content, nature, or availability of those sites. The inclusion of any links does not necessarily imply a recommendation or endorsement of the views expressed within them.</p>
+
+      <h2>4. Affiliate & sponsorship disclosure</h2>
+      <p>Welmira Pasta Odyssey may participate in affiliate marketing programs, which means we may earn a commission on purchases made through links to retailer sites. We only recommend products we genuinely enjoy. Sponsored posts will always be clearly marked.</p>
+
+      <h2>5. Limitation of liability</h2>
+      <p>In no event shall Welmira Pasta Odyssey be liable for any loss or damage, including without limitation, indirect or consequential loss or damage, or any loss or damage whatsoever arising from loss of data or profits arising out of, or in connection with, the use of this website.</p>
+
+      <h2>6. Updates</h2>
+      <p>We reserve the right to amend this disclaimer at any time. Changes will be posted on this page, and we encourage you to review it periodically.</p>
+
+      <div style="margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid #e3d8cc;">
+        <span class="label-sm">📅 effective date: 12 august 2026</span>
+        <p style="color: var(--color-stone); font-size: 0.95rem;">If you have any questions about this disclaimer, please contact our editorial team at <a href="mailto:disclaimer@welmirapasta.com">disclaimer@welmirapasta.com</a>.</p>
+        <address>
+          Welmira Pasta Odyssey · Via della Pasta 12 · 50123 Firenze, Italy
+        </address>
+      </div>
+    </article>
+  </main>
+
+  <!-- footer unique (same as original) -->
+  <footer class="footer-odyssey">
+    <div class="col"><h4>Welmira · Odyssey</h4><p>Authority journal since 2020. Exploring pasta culture, craft, and history.</p><p style="margin-top: 0.8rem;">📍 Tuscany · New York · Tokyo</p></div>
+    <div class="col"><h4>Pages</h4><a href="#">Home</a><a href="#">Blog</a><a href="#">Categories</a><a href="#">About</a><a href="#">Contact</a><a href="#">Authors</a></div>
+    <div class="col"><h4>Policy</h4><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookie</a><a href="#">Disclaimer</a><a href="#">Editorial</a></div>
+    <div class="col"><h4>Resources</h4><a href="#">Archive</a><a href="#">FAQ</a><a href="#">Sitemap</a><a href="#">Resources</a></div>
+  </footer>
+  <div class="footer-bottom">
+    <span>© 2026 Welmira Pasta Odyssey — all rights reserved</span>
+    <span>crafted with salt & semolina</span>
+  </div>
+</div>
+<!-- end container -->
+</body>
+</html>

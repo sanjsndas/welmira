@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welmira Pasta Odyssey · Journal</title>
+  <!-- premium typography · unique system -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+  <style>
+    /* ---------- reset & base ---------- */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #fbf8f4;
+      color: #1d1b1a;
+      font-family: 'Inter', sans-serif;
+      font-weight: 400;
+      line-height: 1.6;
+      padding: 0 1.5rem;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+    .container {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+    /* ---------- brand identity · Welmira Pasta Odyssey ---------- */
+    :root {
+      --color-cream: #f5ede4;
+      --color-ink: #1d1b1a;
+      --color-sand: #d6c9b8;
+      --color-terracotta: #b65f4a;
+      --color-gold: #c9a87c;
+      --color-stone: #8f8276;
+      --color-paper: #fcf9f5;
+    }
+    /* ---------- typography ---------- */
+    h1, h2, h3, h4, .serif {
+      font-family: 'Instrument Serif', serif;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+    }
+    h1 { font-size: 3.8rem; line-height: 1.1; }
+    h2 { font-size: 2.8rem; line-height: 1.15; }
+    h3 { font-size: 2rem; line-height: 1.2; }
+    .label-sm { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600; color: var(--color-stone); }
+    /* ---------- header · navigation (unique floating) ---------- */
+    .nav-odyssey {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.8rem 0 1.2rem;
+      border-bottom: 1px solid rgba(214, 201, 184, 0.3);
+      flex-wrap: wrap;
+      position: relative;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-family: 'Instrument Serif', serif;
+      font-size: 2.2rem;
+      letter-spacing: -0.02em;
+      color: var(--color-ink);
+    }
+    .logo-icon {
+      width: 40px; height: 40px;
+      background: var(--color-terracotta);
+      border-radius: 60% 40% 50% 30%;
+      transform: rotate(8deg);
+      display: inline-block;
+      position: relative;
+    }
+    .logo-icon::after {
+      content: '⌗';
+      position: absolute;
+      font-size: 1.6rem;
+      color: var(--color-paper);
+      top: 6px; left: 10px;
+      transform: rotate(-8deg);
+    }
+    .nav-links {
+      display: flex;
+      gap: 2.4rem;
+      font-weight: 500;
+      font-size: 0.95rem;
+      letter-spacing: 0.02em;
+      color: var(--color-stone);
+      flex-wrap: wrap;
+    }
+    .nav-links a { transition: color 0.2s; }
+    .nav-links a:hover { color: var(--color-terracotta); }
+    .nav-extra { display: flex; gap: 1.2rem; align-items: center; }
+    .pill-btn {
+      background: var(--color-ink);
+      color: var(--color-paper);
+      padding: 0.6rem 1.8rem;
+      border-radius: 40px;
+      font-weight: 500;
+      font-size: 0.85rem;
+      letter-spacing: 0.02em;
+      transition: background 0.25s;
+      border: none;
+    }
+    .pill-btn:hover { background: var(--color-terracotta); }
+    /* ---------- homepage · editorial storytelling layout ---------- */
+    /* section 1 · featured narrative */
+    .featured-narrative {
+      display: grid;
+      grid-template-columns: 1.3fr 0.9fr;
+      gap: 3.5rem;
+      padding: 4rem 0 3.5rem;
+      align-items: start;
+    }
+    .narrative-primary {
+      background: var(--color-paper);
+      padding: 2.8rem 2.8rem 3rem;
+      border-radius: 40px 8px 40px 8px;
+      box-shadow: 0 16px 40px -12px rgba(29, 27, 26, 0.08);
+    }
+    .narrative-primary .meta { margin: 0.8rem 0 0.5rem; }
+    .narrative-primary h2 { font-size: 2.8rem; margin: 0.4rem 0 0.6rem; }
+    .narrative-primary .excerpt { color: var(--color-stone); max-width: 90%; }
+    .btn-ghost {
+      display: inline-block;
+      margin-top: 1.4rem;
+      font-weight: 600;
+      border-bottom: 2px solid var(--color-terracotta);
+      padding-bottom: 0.2rem;
+      transition: all 0.2s;
+      color: var(--color-ink);
+    }
+    .btn-ghost:hover { border-bottom-width: 4px; color: var(--color-terracotta); }
+    .narrative-secondary {
+      display: flex;
+      flex-direction: column;
+      gap: 1.8rem;
+    }
+    .story-card {
+      background: #f4eee7;
+      padding: 1.8rem 2rem;
+      border-radius: 24px 6px 24px 6px;
+      transition: background 0.2s;
+      border-left: 6px solid var(--color-sand);
+    }
+    .story-card:last-child { border-left-color: var(--color-terracotta); }
+    .story-card h3 { font-size: 1.6rem; margin-top: 0.2rem; }
+    .story-card .label-sm { display: block; margin-bottom: 0.2rem; }
+    /* section 2 · knowledge atlas (unique grid) */
+    .knowledge-atlas {
+      padding: 3.5rem 0 4.5rem;
+      background: var(--color-cream);
+      margin: 0 -1.5rem;
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+      border-radius: 60px 0 60px 0;
+    }
+    .atlas-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.2rem;
+      margin-top: 2.2rem;
+    }
+    .atlas-item {
+      background: var(--color-paper);
+      padding: 2.2rem 1.8rem 2.4rem;
+      border-radius: 30px 4px 30px 4px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.02);
+      transition: all 0.25s;
+      border: 1px solid rgba(214, 201, 184, 0.2);
+    }
+    .atlas-item:hover { transform: translateY(-6px); box-shadow: 0 20px 32px -16px rgba(0,0,0,0.08); }
+    .atlas-item .icon-symbol {
+      font-size: 2.2rem;
+      display: block;
+      margin-bottom: 0.4rem;
+      opacity: 0.7;
+    }
+    .atlas-item h3 { font-size: 1.8rem; }
+    /* section 3 · timeline of pasta (split) */
+    .timeline-split {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 4rem;
+      padding: 4rem 0 3rem;
+      align-items: center;
+    }
+    .timeline-visual {
+      background: #ece3d8;
+      padding: 2.4rem 2rem;
+      border-radius: 80px 8px 80px 8px;
+      position: relative;
+    }
+    .timeline-visual .line {
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+    }
+    .epoch {
+      display: flex;
+      align-items: baseline;
+      gap: 1rem;
+      border-bottom: 1px dashed rgba(29,27,26,0.1);
+      padding-bottom: 0.6rem;
+    }
+    .epoch .year { font-weight: 600; font-size: 1.1rem; min-width: 70px; color: var(--color-terracotta); }
+    .timeline-content h2 { margin-bottom: 1rem; }
+    .timeline-content ul { list-style: none; }
+    .timeline-content li { padding: 0.4rem 0; border-bottom: 1px solid rgba(0,0,0,0.02); }
+    /* section 4 · featured longform article (handcrafted) */
+    .longform-feature {
+      background: #fcf9f5;
+      padding: 3.5rem 3rem;
+      margin: 3rem 0 4rem;
+      border-radius: 60px 0 60px 0;
+      border: 1px solid #e8dfd4;
+    }
+    .longform-feature h2 { font-size: 2.6rem; }
+    .longform-body {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 2.5rem;
+      margin-top: 1.5rem;
+    }
+    .longform-body article p { margin-bottom: 1.2rem; color: #2b2826; }
+    .longform-body aside {
+      background: var(--color-cream);
+      padding: 1.8rem 1.8rem 2.2rem;
+      border-radius: 30px 4px 30px 4px;
+    }
+    .longform-body aside h4 { font-family: 'Instrument Serif', serif; font-size: 1.6rem; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.2rem 0;
+      font-size: 0.9rem;
+    }
+    th, td { padding: 0.8rem 0.4rem; border-bottom: 1px solid #d6c9b8; text-align: left; }
+    th { font-weight: 600; color: var(--color-stone); }
+    /* section 5 · floating cards (archive preview) */
+    .floating-archive {
+      padding: 2rem 0 4rem;
+    }
+    .float-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.8rem;
+    }
+    .float-card {
+      background: var(--color-paper);
+      padding: 1.8rem 1.4rem 2rem;
+      border-radius: 40px 4px 40px 4px;
+      box-shadow: 0 12px 28px -12px rgba(0,0,0,0.04);
+      border: 1px solid #e6ddd2;
+      transition: all 0.2s;
+    }
+    .float-card:nth-child(2) { border-radius: 4px 40px 4px 40px; }
+    .float-card:nth-child(3) { border-radius: 40px 4px 40px 4px; background: #f4eee7; }
+    .float-card:nth-child(4) { border-radius: 4px 40px 4px 40px; }
+    .float-card:hover { box-shadow: 0 24px 40px -20px rgba(0,0,0,0.12); }
+    /* footer · handcrafted */
+    .footer-odyssey {
+      border-top: 1px solid #ddd2c5;
+      padding: 3rem 0 2rem;
+      margin-top: 2rem;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 2.5rem;
+      font-size: 0.9rem;
+    }
+    .footer-odyssey .col h4 { font-family: 'Instrument Serif', serif; font-size: 1.3rem; margin-bottom: 0.8rem; }
+    .footer-odyssey .col p, .footer-odyssey .col a { color: var(--color-stone); display: block; margin: 0.2rem 0; }
+    .footer-odyssey .col a:hover { color: var(--color-terracotta); }
+    .footer-bottom {
+      border-top: 1px solid #e3d8cc;
+      padding: 1.5rem 0;
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--color-stone);
+      flex-wrap: wrap;
+    }
+    /* responsive */
+    @media (max-width: 1000px) {
+      .featured-narrative { grid-template-columns: 1fr; }
+      .timeline-split { grid-template-columns: 1fr; }
+      .longform-body { grid-template-columns: 1fr; }
+      .float-grid { grid-template-columns: 1fr 1fr; }
+      .footer-odyssey { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 700px) {
+      .nav-links { gap: 1rem; font-size: 0.8rem; }
+      .float-grid { grid-template-columns: 1fr; }
+      .atlas-grid { grid-template-columns: 1fr; }
+      .footer-odyssey { grid-template-columns: 1fr; }
+      h1 { font-size: 2.8rem; }
+    }
+    /* extra unique details */
+    .border-soft { border-radius: 60px 0 60px 0; }
+    .bg-warm { background: #f2e9e0; }
+    .shadow-floating { box-shadow: 0 20px 40px -20px rgba(0,0,0,0.08); }
+    .rotate-1 { transform: rotate(0.5deg); }
+  </style>
+</head>
+<body>
+<div class="container">
+  <!-- header / navigation -->
+  <header class="nav-odyssey">
+    <div class="logo">
+      <span class="logo-icon"></span>
+      Welmira Pasta · Odyssey
+    </div>
+    <div class="nav-links">
+     <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="terms.html">Terms Of Privacy</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+					<li><a href="cookies.html">Cookies Policy</a></li> 
+                    <li><a href="disclaimer.html">Disclaimer</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+    </div>
+  </header>
+
+  <!-- home : editorial layout (no hero, no featured posts in classic way) -->
+  <main>
+    <!-- 1. narrative feature -->
+    <section class="featured-narrative">
+      <div class="narrative-primary">
+        <span class="label-sm">✦ editorial · pasta as philosophy</span>
+        <h2>The geometry of pasta: <br />why shape matters</h2>
+        <p class="excerpt">A deep exploration into the semiotics of pasta shapes, from the valleys of Tuscany to the streets of Naples. More than just food, it's a language.</p>
+        <a href="#" class="btn-ghost">Read the longform →</a>
+        <div style="margin-top: 2rem; background: #e8ddd0; padding: 0.8rem 1.2rem; border-radius: 40px; display: inline-block; font-size: 0.8rem;">📖 2,800 words · 12 min</div>
+      </div>
+      <div class="narrative-secondary">
+        <div class="story-card">
+          <span class="label-sm">⌛ history</span>
+          <h3>The Silk Road & durum wheat</h3>
+          <p style="color: #4b4440;">How trade routes shaped the pasta we know today.</p>
+        </div>
+        <div class="story-card">
+          <span class="label-sm">🧑‍🍳 technique</span>
+          <h3>Bronze-die vs. Teflon</h3>
+          <p style="color: #4b4440;">The texture debate that divides Italian chefs.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. knowledge atlas (unique grid) -->
+    <section class="knowledge-atlas">
+      <span class="label-sm" style="display: block; text-align: center;">🗺️ · the pasta atlas</span>
+      <h2 style="text-align: center; margin-top: 0.2rem;">Regions, shapes, rituals</h2>
+      <div class="atlas-grid">
+        <div class="atlas-item"><span class="icon-symbol">🌾</span><h3>Emilia-Romagna</h3><p>Egg pasta, tortellini, and the art of sfoglia.</p></div>
+        <div class="atlas-item"><span class="icon-symbol">⛰️</span><h3>Liguria</h3><p>Pesto, trofie, and the sea-salt breeze.</p></div>
+        <div class="atlas-item"><span class="icon-symbol">🏺</span><h3>Puglia</h3><p>Orecchiette, durum, and ancient grains.</p></div>
+      </div>
+    </section>
+
+    <!-- 3. timeline split section -->
+    <section class="timeline-split">
+      <div class="timeline-visual">
+        <div class="line">
+          <div class="epoch"><span class="year">1200</span><span>First dried pasta in Sicily</span></div>
+          <div class="epoch"><span class="year">1500</span><span>Pasta meets tomato</span></div>
+          <div class="epoch"><span class="year">1800</span><span>Industrial extrusion</span></div>
+          <div class="epoch"><span class="year">2024</span><span>Artisanal revival</span></div>
+        </div>
+      </div>
+      <div class="timeline-content">
+        <h2>Pasta through the ages</h2>
+        <ul>
+          <li>• 12th century: Arab influence in Sicily</li>
+          <li>• 16th century: The tomato revolution</li>
+          <li>• 19th century: Naples becomes pasta capital</li>
+          <li>• Today: 350+ shapes and counting</li>
+        </ul>
+        <p style="margin-top: 1.2rem; color: var(--color-stone);">Each shape tells a story of geography, climate, and ingenuity.</p>
+      </div>
+    </section>
+
+    <!-- 4. longform feature article (with table, faq, etc) -->
+    <section class="longform-feature">
+      <span class="label-sm">📄 longform · 2,400 words</span>
+      <h2>Artisanal pasta: mistakes & mastery</h2>
+      <div class="longform-body">
+        <article>
+          <p><strong>Step 1: Flour selection</strong> — not all flours are equal. Use <em>rimacinata</em> for a rustic texture. Avoid over-kneading; the dough should be silky, not elastic.</p>
+          <p><strong>Common mistakes:</strong> adding too much water, skipping the rest, and rolling too thin. The perfect thickness is 1.5mm for most shapes.</p>
+          <table>
+            <tr><th>Shape</th><th>Ideal sauce</th><th>Region</th></tr>
+            <tr><td>Pappardelle</td><td>Wild boar</td><td>Tuscany</td></tr>
+            <tr><td>Orecchiette</td><td>Turnip greens</td><td>Puglia</td></tr>
+            <tr><td>Bigoli</td><td>Anchovy</td><td>Veneto</td></tr>
+          </table>
+          <h3>Expert advice from Nonna Maria</h3>
+          <p>“The water must be <em>salty as the sea</em> — and always cook pasta al dente. The rest is poetry.”</p>
+          <div style="background: #e8ddd0; padding: 1.2rem; border-radius: 20px; margin: 1rem 0;">
+            <strong>🔥 Tip:</strong> reserve a cup of pasta water — it’s liquid gold for sauce emulsion.
+          </div>
+          <h3>FAQs</h3>
+          <p><strong>Q: Can I use all-purpose flour?</strong> Yes, but texture will differ. For authentic results, use Italian 00 or semolina.</p>
+          <p><strong>Q: How long to dry fresh pasta?</strong> 24 hours at room temperature, or 2 hours in a dehydrator.</p>
+        </article>
+        <aside>
+          <h4>📘 also in this series</h4>
+          <ul style="list-style: none; margin-top: 0.8rem;">
+            <li style="padding: 0.4rem 0; border-bottom: 1px solid #d6c9b8;">• The science of gluten</li>
+            <li style="padding: 0.4rem 0; border-bottom: 1px solid #d6c9b8;">• Sauce pairing cheat sheet</li>
+            <li style="padding: 0.4rem 0; border-bottom: 1px solid #d6c9b8;">• Drying & storage guide</li>
+          </ul>
+          <div style="margin-top: 1.5rem; background: #ddd2c5; padding: 0.8rem; border-radius: 30px 0 30px 0;">
+            <span class="label-sm">🎯 infographic</span>
+            <p style="font-weight: 500;">Pasta shapes by sauce weight</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 5. floating cards (archive preview) -->
+    <section class="floating-archive">
+      <span class="label-sm">📚 archive · recent dispatches</span>
+      <div class="float-grid">
+        <div class="float-card"><h3>Pasta & poetry</h3><p>Why pasta appears in Italian literature.</p><span class="label-sm" style="display: block; margin-top: 0.6rem;">6 min read</span></div>
+        <div class="float-card"><h3>Semolina vs. farina</h3><p>A flour comparison for the purist.</p><span class="label-sm" style="display: block; margin-top: 0.6rem;">4 min read</span></div>
+        <div class="float-card"><h3>Pasta shapes of Rome</h3><p>Cacio e pepe, gricia, and carbonara.</p><span class="label-sm" style="display: block; margin-top: 0.6rem;">8 min read</span></div>
+        <div class="float-card"><h3>Gluten-free pasta</h3><p>Rice, corn, and ancient grains.</p><span class="label-sm" style="display: block; margin-top: 0.6rem;">5 min read</span></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- footer unique -->
+  <footer class="footer-odyssey">
+    <div class="col"><h4>Welmira · Odyssey</h4><p>Authority journal since 2020. Exploring pasta culture, craft, and history.</p><p style="margin-top: 0.8rem;">📍 Tuscany · New York · Tokyo</p></div>
+    <div class="col"><h4>Pages</h4><a href="#">Home</a><a href="#">Blog</a><a href="#">Categories</a><a href="#">About</a><a href="#">Contact</a><a href="#">Authors</a></div>
+    <div class="col"><h4>Policy</h4><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookie</a><a href="#">Disclaimer</a><a href="#">Editorial</a></div>
+    <div class="col"><h4>Resources</h4><a href="#">Archive</a><a href="#">FAQ</a><a href="#">Sitemap</a><a href="#">Resources</a></div>
+  </footer>
+  <div class="footer-bottom">
+    <span>© 2026 Welmira Pasta Odyssey — all rights reserved</span>
+    <span>crafted with salt & semolina</span>
+  </div>
+</div>
+<!-- end container -->
+</body>
+</html>

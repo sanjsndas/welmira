@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welmira Pasta Odyssey · Contact</title>
+  <!-- premium typography · unique system -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+  <style>
+    /* ---------- reset & base ---------- */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #fbf8f4;
+      color: #1d1b1a;
+      font-family: 'Inter', sans-serif;
+      font-weight: 400;
+      line-height: 1.6;
+      padding: 0 1.5rem;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+    .container {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+    /* ---------- brand identity · Welmira Pasta Odyssey ---------- */
+    :root {
+      --color-cream: #f5ede4;
+      --color-ink: #1d1b1a;
+      --color-sand: #d6c9b8;
+      --color-terracotta: #b65f4a;
+      --color-gold: #c9a87c;
+      --color-stone: #8f8276;
+      --color-paper: #fcf9f5;
+    }
+    /* ---------- typography ---------- */
+    h1, h2, h3, h4, .serif {
+      font-family: 'Instrument Serif', serif;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+    }
+    h1 { font-size: 3.8rem; line-height: 1.1; }
+    h2 { font-size: 2.8rem; line-height: 1.15; }
+    h3 { font-size: 2rem; line-height: 1.2; }
+    .label-sm { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600; color: var(--color-stone); }
+    /* ---------- header · navigation (unique floating) ---------- */
+    .nav-odyssey {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.8rem 0 1.2rem;
+      border-bottom: 1px solid rgba(214, 201, 184, 0.3);
+      flex-wrap: wrap;
+      position: relative;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-family: 'Instrument Serif', serif;
+      font-size: 2.2rem;
+      letter-spacing: -0.02em;
+      color: var(--color-ink);
+    }
+    .logo-icon {
+      width: 40px; height: 40px;
+      background: var(--color-terracotta);
+      border-radius: 60% 40% 50% 30%;
+      transform: rotate(8deg);
+      display: inline-block;
+      position: relative;
+    }
+    .logo-icon::after {
+      content: '⌗';
+      position: absolute;
+      font-size: 1.6rem;
+      color: var(--color-paper);
+      top: 6px; left: 10px;
+      transform: rotate(-8deg);
+    }
+    .nav-links {
+      display: flex;
+      gap: 2.4rem;
+      font-weight: 500;
+      font-size: 0.95rem;
+      letter-spacing: 0.02em;
+      color: var(--color-stone);
+      flex-wrap: wrap;
+    }
+    .nav-links a { transition: color 0.2s; }
+    .nav-links a:hover { color: var(--color-terracotta); }
+    .nav-extra { display: flex; gap: 1.2rem; align-items: center; }
+    .pill-btn {
+      background: var(--color-ink);
+      color: var(--color-paper);
+      padding: 0.6rem 1.8rem;
+      border-radius: 40px;
+      font-weight: 500;
+      font-size: 0.85rem;
+      letter-spacing: 0.02em;
+      transition: background 0.25s;
+      border: none;
+    }
+    .pill-btn:hover { background: var(--color-terracotta); }
+
+    /* ---------- contact page specific ---------- */
+    .contact-hero {
+      padding: 3.5rem 0 2rem;
+      text-align: center;
+    }
+    .contact-hero h1 {
+      font-size: 3.4rem;
+    }
+    .contact-hero p {
+      max-width: 600px;
+      margin: 0.6rem auto 0;
+      color: var(--color-stone);
+      font-size: 1.1rem;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 3.5rem;
+      padding: 2rem 0 4rem;
+      align-items: start;
+    }
+
+    /* contact details cards */
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 1.8rem;
+    }
+    .detail-card {
+      background: var(--color-paper);
+      padding: 2rem 2rem 2.2rem;
+      border-radius: 40px 4px 40px 4px;
+      box-shadow: 0 12px 28px -12px rgba(0,0,0,0.04);
+      border: 1px solid #e6ddd2;
+    }
+    .detail-card h3 {
+      font-size: 1.6rem;
+      margin-bottom: 0.4rem;
+    }
+    .detail-card .icon-big {
+      font-size: 2.2rem;
+      display: block;
+      margin-bottom: 0.2rem;
+    }
+    .detail-card address {
+      font-style: normal;
+      color: var(--color-stone);
+      margin-top: 0.2rem;
+    }
+    .detail-card .label-sm {
+      display: block;
+      margin-bottom: 0.25rem;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 1.2rem;
+      flex-wrap: wrap;
+      margin-top: 0.8rem;
+    }
+    .social-links a {
+      background: var(--color-cream);
+      padding: 0.4rem 1.2rem;
+      border-radius: 40px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      transition: all 0.2s;
+      border: 1px solid transparent;
+    }
+    .social-links a:hover {
+      background: var(--color-terracotta);
+      color: white;
+      border-color: var(--color-terracotta);
+    }
+
+    /* contact form */
+    .contact-form-wrapper {
+      background: var(--color-paper);
+      padding: 2.8rem 2.8rem 3rem;
+      border-radius: 60px 4px 60px 4px;
+      box-shadow: 0 16px 40px -12px rgba(29, 27, 26, 0.06);
+      border: 1px solid #e8dfd4;
+    }
+    .contact-form-wrapper h2 {
+      font-size: 2.4rem;
+      margin-bottom: 0.2rem;
+    }
+    .contact-form-wrapper .sub {
+      color: var(--color-stone);
+      margin-bottom: 1.8rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+    .form-group label {
+      display: block;
+      font-weight: 500;
+      font-size: 0.9rem;
+      margin-bottom: 0.3rem;
+      color: var(--color-ink);
+    }
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 0.8rem 1rem;
+      border: 1px solid #ddd2c5;
+      border-radius: 20px 4px 20px 4px;
+      background: #fcf9f5;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      transition: border 0.2s, box-shadow 0.2s;
+    }
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      outline: none;
+      border-color: var(--color-terracotta);
+      box-shadow: 0 0 0 3px rgba(182, 95, 74, 0.15);
+    }
+    .form-group textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.2rem;
+    }
+    .btn-submit {
+      background: var(--color-terracotta);
+      color: white;
+      border: none;
+      padding: 0.9rem 2.8rem;
+      border-radius: 40px;
+      font-weight: 600;
+      font-size: 1rem;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      transition: background 0.25s, transform 0.1s;
+      margin-top: 0.4rem;
+      width: 100%;
+    }
+    .btn-submit:hover {
+      background: #a04f3d;
+    }
+    .btn-submit:active {
+      transform: scale(0.98);
+    }
+
+    /* footer same as original */
+    .footer-odyssey {
+      border-top: 1px solid #ddd2c5;
+      padding: 3rem 0 2rem;
+      margin-top: 2rem;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 2.5rem;
+      font-size: 0.9rem;
+    }
+    .footer-odyssey .col h4 { font-family: 'Instrument Serif', serif; font-size: 1.3rem; margin-bottom: 0.8rem; }
+    .footer-odyssey .col p, .footer-odyssey .col a { color: var(--color-stone); display: block; margin: 0.2rem 0; }
+    .footer-odyssey .col a:hover { color: var(--color-terracotta); }
+    .footer-bottom {
+      border-top: 1px solid #e3d8cc;
+      padding: 1.5rem 0;
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--color-stone);
+      flex-wrap: wrap;
+    }
+
+    /* responsive */
+    @media (max-width: 1000px) {
+      .contact-grid { grid-template-columns: 1fr; }
+      .footer-odyssey { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 700px) {
+      .nav-links { gap: 1rem; font-size: 0.8rem; }
+      .form-row { grid-template-columns: 1fr; }
+      .footer-odyssey { grid-template-columns: 1fr; }
+      .contact-hero h1 { font-size: 2.8rem; }
+      .contact-form-wrapper { padding: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <!-- header / navigation (same as original) -->
+  <header class="nav-odyssey">
+    <div class="logo">
+      <span class="logo-icon"></span>
+      Welmira Pasta · Odyssey
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" style="color: var(--color-terracotta);">Contact</a>
+      <a href="terms.html">Terms Of Privacy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html">Cookies Policy</a>
+      <a href="disclaimer.html">Disclaimer</a>
+      <a href="categories.html">Categories</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- contact hero -->
+    <section class="contact-hero">
+      <span class="label-sm">✉️ · get in touch</span>
+      <h1>Let’s talk pasta</h1>
+      <p>Whether you have a question, a story, or a recipe to share — we’d love to hear from you.</p>
+    </section>
+
+    <!-- contact grid: details + form -->
+    <section class="contact-grid">
+      <!-- left: contact info -->
+      <div class="contact-details">
+        <div class="detail-card">
+          <span class="icon-big">📍</span>
+          <h3>Visit our kitchen</h3>
+          <span class="label-sm">by appointment only</span>
+          <address>
+            Via della Pasta 12<br />
+            50123 Firenze, Italy
+          </address>
+          <p style="margin-top: 0.6rem; color: var(--color-stone);">+39 055 123 4567</p>
+        </div>
+
+        <div class="detail-card">
+          <span class="icon-big">📬</span>
+          <h3>Write to us</h3>
+          <span class="label-sm">editorial & general</span>
+          <p style="color: var(--color-stone);">hello@welmirapasta.com</p>
+          <p style="color: var(--color-stone);">press@welmirapasta.com</p>
+        </div>
+
+        <div class="detail-card">
+          <span class="icon-big">🕊️</span>
+          <h3>Social pasta</h3>
+          <span class="label-sm">follow the journey</span>
+          <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">YouTube</a>
+            <a href="#">X</a>
+            <a href="#">Substack</a>
+          </div>
+        </div>
+
+        <div class="detail-card" style="background: #f4eee7; border-left: 6px solid var(--color-terracotta);">
+          <span class="icon-big">⏳</span>
+          <h3>Office hours</h3>
+          <p style="color: var(--color-stone);">Mon – Fri: 9:00 – 18:00 (CET)</p>
+          <p style="color: var(--color-stone);">Sat: 10:00 – 14:00</p>
+          <p style="color: var(--color-stone);">Sun: closed (pasta day)</p>
+        </div>
+      </div>
+
+      <!-- right: contact form -->
+      <div class="contact-form-wrapper">
+        <h2>Send a note</h2>
+        <p class="sub">We reply within 24 hours (unless we’re making fresh pasta).</p>
+        <form action="#" method="post">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" placeholder="Nonna Maria" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" placeholder="hello@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject">
+              <option value="general">General inquiry</option>
+              <option value="editorial">Editorial / story pitch</option>
+              <option value="press">Press & media</option>
+              <option value="collab">Collaboration</option>
+              <option value="recipe">Recipe suggestion</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell us about your pasta journey..." required></textarea>
+          </div>
+          <div class="form-group" style="display: flex; align-items: center; gap: 0.6rem;">
+            <input type="checkbox" id="consent" name="consent" value="yes" style="width: auto; border-radius: 4px;" />
+            <label for="consent" style="font-weight: 400; font-size: 0.85rem; color: var(--color-stone);">I agree to the privacy policy and subscribe to the newsletter.</label>
+          </div>
+          <button type="submit" class="btn-submit">Send message ✦</button>
+        </form>
+        <p style="margin-top: 1.2rem; font-size: 0.75rem; color: var(--color-stone); text-align: center;">We treat your data with care, just like our pasta.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- footer unique (same as original) -->
+  <footer class="footer-odyssey">
+    <div class="col"><h4>Welmira · Odyssey</h4><p>Authority journal since 2020. Exploring pasta culture, craft, and history.</p><p style="margin-top: 0.8rem;">📍 Tuscany · New York · Tokyo</p></div>
+    <div class="col"><h4>Pages</h4><a href="#">Home</a><a href="#">Blog</a><a href="#">Categories</a><a href="#">About</a><a href="#">Contact</a><a href="#">Authors</a></div>
+    <div class="col"><h4>Policy</h4><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookie</a><a href="#">Disclaimer</a><a href="#">Editorial</a></div>
+    <div class="col"><h4>Resources</h4><a href="#">Archive</a><a href="#">FAQ</a><a href="#">Sitemap</a><a href="#">Resources</a></div>
+  </footer>
+  <div class="footer-bottom">
+    <span>© 2026 Welmira Pasta Odyssey — all rights reserved</span>
+    <span>crafted with salt & semolina</span>
+  </div>
+</div>
+<!-- end container -->
+</body>
+</html>

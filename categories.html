@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Categories · Welmira Pasta Odyssey</title>
+  <!-- premium typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+  <style>
+    /* ---------- reset & base ---------- */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #fbf8f4;
+      color: #1d1b1a;
+      font-family: 'Inter', sans-serif;
+      font-weight: 400;
+      line-height: 1.6;
+      padding: 0 1.5rem;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+    .container {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+    /* ---------- brand identity ---------- */
+    :root {
+      --color-cream: #f5ede4;
+      --color-ink: #1d1b1a;
+      --color-sand: #d6c9b8;
+      --color-terracotta: #b65f4a;
+      --color-gold: #c9a87c;
+      --color-stone: #8f8276;
+      --color-paper: #fcf9f5;
+    }
+    /* ---------- typography ---------- */
+    h1, h2, h3, h4, .serif {
+      font-family: 'Instrument Serif', serif;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+    }
+    h1 { font-size: 3.8rem; line-height: 1.1; }
+    h2 { font-size: 2.8rem; line-height: 1.15; margin-bottom: 0.5rem; }
+    h3 { font-size: 1.8rem; line-height: 1.2; margin: 1.8rem 0 0.6rem; }
+    .label-sm { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600; color: var(--color-stone); }
+    /* ---------- header · navigation ---------- */
+    .nav-odyssey {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.8rem 0 1.2rem;
+      border-bottom: 1px solid rgba(214, 201, 184, 0.3);
+      flex-wrap: wrap;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-family: 'Instrument Serif', serif;
+      font-size: 2.2rem;
+      letter-spacing: -0.02em;
+      color: var(--color-ink);
+    }
+    .logo-icon {
+      width: 40px; height: 40px;
+      background: var(--color-terracotta);
+      border-radius: 60% 40% 50% 30%;
+      transform: rotate(8deg);
+      display: inline-block;
+      position: relative;
+    }
+    .logo-icon::after {
+      content: '⌗';
+      position: absolute;
+      font-size: 1.6rem;
+      color: var(--color-paper);
+      top: 6px; left: 10px;
+      transform: rotate(-8deg);
+    }
+    .nav-links {
+      display: flex;
+      gap: 2.4rem;
+      font-weight: 500;
+      font-size: 0.95rem;
+      letter-spacing: 0.02em;
+      color: var(--color-stone);
+      flex-wrap: wrap;
+    }
+    .nav-links a { transition: color 0.2s; }
+    .nav-links a:hover { color: var(--color-terracotta); }
+    .nav-links a.active { color: var(--color-terracotta); border-bottom: 2px solid var(--color-terracotta); padding-bottom: 2px; }
+
+    /* ---------- categories hero ---------- */
+    .categories-hero {
+      padding: 3rem 0 1.5rem;
+      border-bottom: 1px solid rgba(214, 201, 184, 0.2);
+      margin-bottom: 2.5rem;
+    }
+    .categories-hero h1 { font-size: 4rem; line-height: 1.05; }
+    .categories-hero .sub {
+      font-size: 1.2rem;
+      color: var(--color-stone);
+      max-width: 70%;
+      margin-top: 0.4rem;
+    }
+
+    /* ---------- category grid ---------- */
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 2rem;
+      margin: 2.5rem 0 4rem;
+    }
+    .category-card {
+      background: var(--color-paper);
+      border-radius: 40px 8px 40px 8px;
+      border: 1px solid #e8dfd4;
+      padding: 1.8rem 1.8rem 2rem;
+      transition: box-shadow 0.2s, transform 0.2s;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+      display: flex;
+      flex-direction: column;
+    }
+    .category-card:hover {
+      box-shadow: 0 12px 28px rgba(0,0,0,0.04);
+      transform: translateY(-3px);
+    }
+    .category-card .emoji-big {
+      font-size: 2.6rem;
+      line-height: 1;
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+    .category-card h3 {
+      font-family: 'Instrument Serif', serif;
+      font-size: 1.8rem;
+      margin: 0.2rem 0 0.3rem;
+      letter-spacing: -0.01em;
+    }
+    .category-card .desc {
+      color: var(--color-stone);
+      font-size: 0.95rem;
+      margin: 0.25rem 0 1rem;
+      flex: 1;
+    }
+    .category-card .meta {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--color-stone);
+      border-top: 1px solid #e8dfd4;
+      padding-top: 0.8rem;
+      margin-top: 0.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .category-card .meta .count {
+      background: var(--color-cream);
+      padding: 0.2rem 0.8rem;
+      border-radius: 40px;
+      font-weight: 500;
+      color: var(--color-terracotta);
+    }
+    .category-card .btn-cat {
+      align-self: flex-start;
+      margin-top: 0.6rem;
+      font-weight: 600;
+      border-bottom: 2px solid var(--color-terracotta);
+      padding-bottom: 0.1rem;
+      color: var(--color-ink);
+      transition: all 0.2s;
+      font-size: 0.9rem;
+    }
+    .category-card .btn-cat:hover { border-bottom-width: 4px; color: var(--color-terracotta); }
+
+    /* ---------- featured category (big card) ---------- */
+    .featured-category {
+      background: var(--color-cream);
+      border-radius: 40px 8px 40px 8px;
+      padding: 2.5rem 3rem;
+      margin: 1.5rem 0 2.5rem;
+      border-left: 6px solid var(--color-gold);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .featured-category .feat-text h2 { margin-bottom: 0.2rem; }
+    .featured-category .feat-text p { color: var(--color-stone); max-width: 600px; }
+    .featured-category .feat-tag {
+      background: var(--color-paper);
+      padding: 0.4rem 1.2rem;
+      border-radius: 60px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      letter-spacing: 0.04em;
+      color: var(--color-terracotta);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+    }
+
+    /* ---------- footer ---------- */
+    .footer-odyssey {
+      border-top: 1px solid #ddd2c5;
+      padding: 3rem 0 2rem;
+      margin-top: 2rem;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 2.5rem;
+      font-size: 0.9rem;
+    }
+    .footer-odyssey .col h4 { font-family: 'Instrument Serif', serif; font-size: 1.3rem; margin-bottom: 0.8rem; }
+    .footer-odyssey .col p, .footer-odyssey .col a { color: var(--color-stone); display: block; margin: 0.2rem 0; }
+    .footer-odyssey .col a:hover { color: var(--color-terracotta); }
+    .footer-bottom {
+      border-top: 1px solid #e3d8cc;
+      padding: 1.5rem 0;
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--color-stone);
+      flex-wrap: wrap;
+    }
+    /* ---------- responsive ---------- */
+    @media (max-width: 1000px) {
+      .categories-hero .sub { max-width: 90%; }
+      .footer-odyssey { grid-template-columns: 1fr 1fr; }
+      .featured-category { flex-direction: column; align-items: flex-start; gap: 1rem; }
+    }
+    @media (max-width: 700px) {
+      .nav-links { gap: 1rem; font-size: 0.8rem; }
+      .footer-odyssey { grid-template-columns: 1fr; }
+      h1 { font-size: 2.8rem; }
+      .category-grid { grid-template-columns: 1fr; }
+      .featured-category { padding: 1.8rem; }
+    }
+    .btn-ghost {
+      display: inline-block;
+      margin-top: 0.4rem;
+      font-weight: 600;
+      border-bottom: 2px solid var(--color-terracotta);
+      padding-bottom: 0.2rem;
+      transition: all 0.2s;
+      color: var(--color-ink);
+    }
+    .btn-ghost:hover { border-bottom-width: 4px; color: var(--color-terracotta); }
+  </style>
+</head>
+<body>
+<div class="container">
+  <!-- header / navigation -->
+  <header class="nav-odyssey">
+    <div class="logo">
+      <span class="logo-icon"></span>
+      Welmira Pasta · Odyssey
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html">Terms Of Service</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html">Cookies Policy</a>
+      <a href="disclaimer.html">Disclaimer</a>
+      <a href="categories.html" class="active">Categories</a>
+    </div>
+  </header>
+
+  <!-- CATEGORIES PAGE -->
+  <main>
+    <!-- hero -->
+    <section class="categories-hero">
+      <span class="label-sm">🗂️ · explore the odyssey</span>
+      <h1>Pasta <br />categories</h1>
+      <p class="sub">Every shape tells a story. Navigate our journal through the world of pasta — from tradition to innovation.</p>
+    </section>
+
+    <!-- featured category -->
+    <div class="featured-category">
+      <div class="feat-text">
+        <span class="label-sm" style="color: var(--color-terracotta);">✨ featured</span>
+        <h2>Artisanal Shapes</h2>
+        <p>Hand‑crafted pasta from the hills of Tuscany. Discover the stories behind orecchiette, casarecce, and strozzapreti.</p>
+      </div>
+      <span class="feat-tag">🍝 28 articles</span>
+    </div>
+
+    <!-- category grid -->
+    <div class="category-grid">
+      <!-- card 1 -->
+      <div class="category-card">
+        <span class="emoji-big">🍅</span>
+        <h3>Southern Italian</h3>
+        <p class="desc">Bold flavours, tomato, basil, and the spirit of Naples. Recipes and travels from Campania to Puglia.</p>
+        <div class="meta">
+          <span>📄 43 posts</span>
+          <span class="count">new</span>
+        </div>
+        <a href="#" class="btn-cat">explore →</a>
+      </div>
+      <!-- card 2 -->
+      <div class="category-card">
+        <span class="emoji-big">🌿</span>
+        <h3>Pesto &amp; Herbs</h3>
+        <p class="desc">Ligurian basil, wild fennel, and mountain mint. Fresh, aromatic pasta sauces and condiments.</p>
+        <div class="meta">
+          <span>📄 18 posts</span>
+          <span class="count">trending</span>
+        </div>
+        <a href="#" class="btn-cat">explore →</a>
+      </div>
+      <!-- card 3 -->
+      <div class="category-card">
+        <span class="emoji-big">🧀</span>
+        <h3>Cheese &amp; Cream</h3>
+        <p class="desc">Pecorino, Parmesan, Gorgonzola, and butter. Rich, comforting pasta dishes for any season.</p>
+        <div class="meta">
+          <span>📄 22 posts</span>
+          <span class="count">classic</span>
+        </div>
+        <a href="#" class="btn-cat">explore →</a>
+      </div>
+      <!-- card 4 -->
+      <div class="category-card">
+        <span class="emoji-big">🐟</span>
+        <h3>Seafood &amp; Coast</h3>
+        <p class="desc">Sicilian sardines, clams, and anchovies. The sea meets pasta in the most elegant way.</p>
+        <div class="meta">
+          <span>📄 15 posts</span>
+          <span class="count">editor's pick</span>
+        </div>
+        <a href="#" class="btn-cat">explore →</a>
+      </div>
+      <!-- card 5 -->
+      <div class="category-card">
+        <span class="emoji-big">🌶️</span>
+        <h3>Spicy &amp; Bold</h3>
+        <p class="desc">Chili, garlic, and 'nduja. For those who like a fiery kick with their pasta.</p>
+        <div class="meta">
+          <span>📄 9 posts</span>
+          <span class="count">hot</span>
+        </div>
+        <a href="#" class="btn-cat">explore →</a>
+      </div>
+      <!-- card 6 -->
+      <div class="category-card">
+        <span class="emoji-big">🥬</span>
+        <h3>Vegetable &amp; Garden</h3>
+        <p class="desc">Zucchini, eggplant, artichokes, and tomatoes. Garden‑fresh pasta, light and vibrant.</p>
+        <div class="meta">
+          <span>📄 26 posts</span>
+          <span class="count">seasonal</span>
+        </div>
+        <a href="#" class="btn-cat">explore →</a>
+      </div>
+      <!-- card 7 -->
+      <div class="category-card">
+        <span class="emoji-big">🧄</span>
+        <h3>Garlic &amp; Oil</h3>
+        <p class="desc">The simplicity of aglio e olio, with a twist. Minimalist, yet unforgettable.</p>
+        <div class="meta">
+          <span>📄 12 posts</span>
+          <span class="count">essential</span>
+        </div>
+        <a href="#" class="btn-cat">explore →</a>
+      </div>
+      <!-- card 8 -->
+      <div class="category-card">
+        <span class="emoji-big">🍷</span>
+        <h3>Wine &amp; Pairings</h3>
+        <p class="desc">The perfect wine for every pasta. From Chianti to Verdicchio, elevate your table.</p>
+        <div class="meta">
+          <span>📄 14 posts</span>
+          <span class="count">sommelier</span>
+        </div>
+        <a href="#" class="btn-cat">explore →</a>
+      </div>
+    </div>
+
+    <!-- subtle back link -->
+    <div style="display: flex; justify-content: flex-end; margin: -0.5rem 0 2rem;">
+      <a href="about.html" class="btn-ghost">← back to about</a>
+    </div>
+
+  </main>
+
+  <!-- footer -->
+  <footer class="footer-odyssey">
+    <div class="col"><h4>Welmira · Odyssey</h4><p>Authority journal since 2020. Exploring pasta culture, craft, and history.</p><p style="margin-top: 0.8rem;">📍 Tuscany · New York · Tokyo</p></div>
+    <div class="col"><h4>Pages</h4><a href="#">Home</a><a href="#">Blog</a><a href="categories.html" style="color: var(--color-terracotta);">Categories</a><a href="#">About</a><a href="#">Contact</a><a href="#">Authors</a></div>
+    <div class="col"><h4>Policy</h4><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="cookies.html">Cookie</a><a href="disclaimer.html">Disclaimer</a><a href="#">Editorial</a></div>
+    <div class="col"><h4>Resources</h4><a href="#">Archive</a><a href="#">FAQ</a><a href="#">Sitemap</a><a href="#">Resources</a></div>
+  </footer>
+  <div class="footer-bottom">
+    <span>© 2026 Welmira Pasta Odyssey — all rights reserved</span>
+    <span>crafted with salt & semolina</span>
+  </div>
+</div>
+<!-- end container -->
+</body>
+</html>
